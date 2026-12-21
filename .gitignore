@@ -27,7 +27,7 @@ MANIFEST
 .pytest_cache/
 
 # Environments
-venv/
+.venv/
 .python-version
 .env*
 
